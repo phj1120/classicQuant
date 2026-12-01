@@ -1,13 +1,13 @@
 {
-  "selected_month": "2026-11",
-  "selected_date": "2026-11-02",
+  "selected_month": "2026-12",
+  "selected_date": "2026-12-01",
   "selected": [
     {
-      "name": "ivy",
+      "name": "gem",
       "weight": 0.5
     },
     {
-      "name": "laa",
+      "name": "daa",
       "weight": 0.5
     }
   ]
