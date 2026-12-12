@@ -5208,3 +5208,33 @@ timestamp,event_type,strategy,detail,git_rev,config_hash
 2026-12-11T07:47:17Z,NAV_REJECTED,portfolio,date=2026-12-11 | daily_return=0.3416 | threshold=0.1000 | total_equity=1234.37 | prev_total_equity=920.07,66fd0ba,20c5dd9d
 2026-12-11T07:51:05Z,CIRCUIT_BREAKER,portfolio,date=2026-12-11 | state=defensive | current_dd=-0.2408 | threshold=-0.1800 | fallback=permanent,66fd0ba,20c5dd9d
 2026-12-11T07:51:05Z,REBALANCE_SKIP,portfolio,date=2026-12-11 | reason=nav sanity gate rejected — untrusted balance snapshot,66fd0ba,20c5dd9d
+2026-12-12T07:47:14Z,SIGNAL_COLLECT,daa,date=2026-12-12 | mode=defensive | targets=IEF:1.00,612dcff,20c5dd9d
+2026-12-12T07:47:14Z,NAV_UPDATE,daa,date=2026-12-12 | gross_nav=2.400958 | net_nav=2.370016 | daily_return=0.000000,612dcff,20c5dd9d
+2026-12-12T07:47:30Z,SIGNAL_COLLECT,vaa,date=2026-12-12 | mode=defensive | targets=IEF:1.00,612dcff,20c5dd9d
+2026-12-12T07:47:30Z,NAV_UPDATE,vaa,date=2026-12-12 | gross_nav=2.057275 | net_nav=2.030755 | daily_return=0.000000,612dcff,20c5dd9d
+2026-12-12T07:48:03Z,SIGNAL_COLLECT,paa,date=2026-12-12 | mode=defensive | targets=IEF:0.92|TLT:0.08,612dcff,20c5dd9d
+2026-12-12T07:48:03Z,NAV_UPDATE,paa,date=2026-12-12 | gross_nav=1.858579 | net_nav=1.834627 | daily_return=0.000000,612dcff,20c5dd9d
+2026-12-12T07:48:36Z,SIGNAL_COLLECT,baa_g12,date=2026-12-12 | mode=defensive | targets=IEF:1.00,612dcff,20c5dd9d
+2026-12-12T07:48:36Z,NAV_UPDATE,baa_g12,date=2026-12-12 | gross_nav=1.743718 | net_nav=1.721249 | daily_return=0.000000,612dcff,20c5dd9d
+2026-12-12T07:48:52Z,SIGNAL_COLLECT,baa_g4,date=2026-12-12 | mode=defensive | targets=IEF:1.00,612dcff,20c5dd9d
+2026-12-12T07:48:53Z,NAV_UPDATE,baa_g4,date=2026-12-12 | gross_nav=2.059602 | net_nav=2.033057 | daily_return=0.000000,612dcff,20c5dd9d
+2026-12-12T07:49:00Z,SIGNAL_COLLECT,gem,date=2026-12-12 | mode=offensive | targets=EFA:1.00,612dcff,20c5dd9d
+2026-12-12T07:49:00Z,NAV_UPDATE,gem,date=2026-12-12 | gross_nav=2.904189 | net_nav=2.866751 | daily_return=0.000000,612dcff,20c5dd9d
+2026-12-12T07:49:16Z,SIGNAL_COLLECT,haa,date=2026-12-12 | mode=defensive | targets=IEF:1.00,612dcff,20c5dd9d
+2026-12-12T07:49:16Z,NAV_UPDATE,haa,date=2026-12-12 | gross_nav=2.084165 | net_nav=2.057298 | daily_return=0.000000,612dcff,20c5dd9d
+2026-12-12T07:49:26Z,SIGNAL_COLLECT,permanent,date=2026-12-12 | mode=offensive | targets=SPY:0.25|TLT:0.25|GLD:0.25|BIL:0.25,612dcff,20c5dd9d
+2026-12-12T07:49:26Z,NAV_UPDATE,permanent,date=2026-12-12 | gross_nav=2.407811 | net_nav=2.376766 | daily_return=0.000000,612dcff,20c5dd9d
+2026-12-12T07:49:38Z,SIGNAL_COLLECT,all_weather,date=2026-12-12 | mode=offensive | targets=SPY:0.30|TLT:0.40|IEF:0.15|GLD:0.07|DBC:0.07,612dcff,20c5dd9d
+2026-12-12T07:49:38Z,NAV_UPDATE,all_weather,date=2026-12-12 | gross_nav=2.205482 | net_nav=2.177048 | daily_return=0.000000,612dcff,20c5dd9d
+2026-12-12T07:49:50Z,SIGNAL_COLLECT,golden_butterfly,date=2026-12-12 | mode=offensive | targets=SPY:0.20|VBR:0.20|TLT:0.20|SHY:0.20|GLD:0.20,612dcff,20c5dd9d
+2026-12-12T07:49:50Z,NAV_UPDATE,golden_butterfly,date=2026-12-12 | gross_nav=2.675374 | net_nav=2.640887 | daily_return=0.000000,612dcff,20c5dd9d
+2026-12-12T07:50:03Z,SIGNAL_COLLECT,gtaa,date=2026-12-12 | mode=offensive | targets=VNQ:0.50|IEF:0.50,612dcff,20c5dd9d
+2026-12-12T07:50:04Z,NAV_UPDATE,gtaa,date=2026-12-12 | gross_nav=2.040334 | net_nav=2.014035 | daily_return=0.000000,612dcff,20c5dd9d
+2026-12-12T07:50:17Z,SIGNAL_COLLECT,ivy,date=2026-12-12 | mode=offensive | targets=VNQ:0.50|IEF:0.50,612dcff,20c5dd9d
+2026-12-12T07:50:18Z,NAV_UPDATE,ivy,date=2026-12-12 | gross_nav=2.005999 | net_nav=1.980143 | daily_return=0.000000,612dcff,20c5dd9d
+2026-12-12T07:50:34Z,SIGNAL_COLLECT,faa,date=2026-12-12 | mode=offensive | targets=SHY:0.67|AGG:0.33,612dcff,20c5dd9d
+2026-12-12T07:50:35Z,NAV_UPDATE,faa,date=2026-12-12 | gross_nav=1.888268 | net_nav=1.863931 | daily_return=0.000000,612dcff,20c5dd9d
+2026-12-12T07:50:52Z,SIGNAL_COLLECT,eaa,date=2026-12-12 | mode=offensive | targets=IEF:1.00,612dcff,20c5dd9d
+2026-12-12T07:50:53Z,NAV_UPDATE,eaa,date=2026-12-12 | gross_nav=1.196706 | net_nav=1.181280 | daily_return=0.000000,612dcff,20c5dd9d
+2026-12-12T07:51:06Z,SIGNAL_COLLECT,laa,date=2026-12-12 | mode=offensive | targets=QQQ:0.25|IWD:0.25|GLD:0.25|IEF:0.25,612dcff,20c5dd9d
+2026-12-12T07:51:07Z,NAV_UPDATE,laa,date=2026-12-12 | gross_nav=3.509287 | net_nav=3.464050 | daily_return=0.000000,612dcff,20c5dd9d
